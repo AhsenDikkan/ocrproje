@@ -1,0 +1,20 @@
+:root { font-family: Arial, sans-serif; color: #222; background: #f4f6f8; }
+main { max-width: 1100px; margin: 20px auto; padding: 20px; }
+section { background: white; border-radius: 8px; padding: 16px; margin: 14px 0; box-shadow: 0 1px 4px #ccd; }
+label { display: inline-block; margin: 6px 10px 6px 0; }
+input { padding: 7px; }
+button { padding: 8px 12px; cursor: pointer; margin: 4px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border-bottom: 1px solid #ddd; padding: 8px; text-align: left; }
+#dropzone { border: 2px dashed #789; padding: 24px; margin: 8px 0; }
+#preview { max-width: 300px; max-height: 300px; display: block; }
+.message { padding: 10px; background: #ffe8e8; border: 1px solid #c66; }
+.low { border: 2px solid #e5b800 !important; background: #fffbd6; }
+.green { color: #fff; background: #248b45; padding: 3px 6px; border-radius: 10px; }
+.yellow { color: #222; background: #f2c94c; padding: 3px 6px; border-radius: 10px; }
+.red { color: #fff; background: #c0392b; padding: 3px 6px; border-radius: 10px; }
+.bar { height: 16px; background: #ddd; margin: 4px 0; }
+.bar-fill { height: 100%; background: #4c8; }
+.bar-fill.over { background: #c0392b; }
+.nutrient-field { vertical-align: top; width: min(230px, 100%); }
+.ocr-source { display: block; max-width: 230px; margin-top: 4px; color: #555; font-size: 0.78rem; overflow-wrap: anywhere; }

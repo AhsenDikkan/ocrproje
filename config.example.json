@@ -1,0 +1,9 @@
+{
+  "app": {"secret_key": "change-this-secret-key", "debug": false, "host": "127.0.0.1", "port": 5000},
+  "database": {"sqlite_path": "data/app.db"},
+  "upload": {"max_mb": 8, "allowed": ["jpg", "jpeg", "png", "webp"], "max_side_px": 2000},
+  "ocr": {"min_score": 0.80},
+  "ri": {"energy_kcal": 2000, "fat_g": 70, "saturated_fat_g": 20, "carbohydrate_g": 260, "sugars_g": 90, "protein_g": 50, "salt_g": 6},
+  "traffic": {"fat_g": [3, 17.5], "saturated_fat_g": [1.5, 5], "sugars_g": [5, 22.5], "salt_g": [0.3, 1.5]},
+  "energy_tolerance_percent": 15
+}

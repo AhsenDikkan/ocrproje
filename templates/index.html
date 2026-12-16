@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Besin Etiketi Hesaplayıcı</title>
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <main>
+    <h1>Besin Etiketi Hesaplayıcı</h1>
+    <div id="message" class="message" hidden></div>
+    <section>
+      <h2>Etiket Oku</h2>
+      <input id="image" type="file" accept="image/jpeg,image/png,image/webp">
+      <div id="dropzone" title="JPG, PNG veya WebP etiketi sürükleyin">Dosyayı sürükleyip bırakın veya seçin</div>
+      <img id="preview" alt="Etiket önizleme" hidden>
+      <button id="read-btn">Oku</button>
+      <button id="manual-btn" type="button">Elle gir</button>
+      <div id="ocr-warnings"></div>
+      <form id="product-form" hidden>
+        <label title="Ürün adı">Ad <input name="name" maxlength="120" required></label>
+        <label title="Marka">Marka <input name="brand"></label>
+        <div id="fields"></div>
+        <button type="submit">Kaydet</button>
+      </form>
+      <details><summary>Ham metni göster</summary><pre id="raw-text"></pre></details>
+    </section>
+    <section>
+      <h2>Ürünler</h2>
+      <table><thead><tr><th>Ad</th><th>Marka</th><th>kcal/100 g</th><th>Trafik ışıkları</th><th>İşlem</th></tr></thead><tbody id="product-list"></tbody></table>
+      <div id="calculator" hidden>
+        <h3 id="calc-name"></h3>
+        <label title="Tüketilen gram miktarı">Gram <input id="amount-g" type="number" min="0.1" max="5000" value="100"></label>
+        <button id="portion-btn" type="button" hidden></button>
+        <div id="calc-results"></div>
+        <button id="add-log-btn">Günlüğe ekle</button>
+      </div>
+    </section>
+    <section>
+      <h2>Bugün</h2>
+      <label title="Kayıtların gösterileceği gün">Tarih <input id="log-date" type="date"></label>
+      <table><thead><tr><th>Ürün</th><th>Gram</th><th>Sil</th></tr></thead><tbody id="log-list"></tbody></table>
+      <div id="day-results"></div>
+    </section>
+    <footer>Bilgi amaçlıdır, tıbbi tavsiye değildir.</footer>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

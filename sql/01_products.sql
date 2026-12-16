@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS products (
+  id INTEGER PRIMARY KEY,
+  name TEXT NOT NULL,
+  brand TEXT,
+  energy_kcal REAL NOT NULL,
+  energy_kj REAL,
+  fat_g REAL NOT NULL,
+  saturated_fat_g REAL,
+  carbohydrate_g REAL NOT NULL,
+  sugars_g REAL,
+  fiber_g REAL,
+  protein_g REAL NOT NULL,
+  salt_g REAL,
+  portion_g REAL,
+  ocr_raw_text TEXT,
+  ocr_min_score REAL,
+  source TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
+);
